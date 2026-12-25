@@ -1,6 +1,6 @@
 # MQ Explorer Plus
 
-> **This project is archived. Its successor is [MQ Explorer Plus 2](https://github.com/bgiot/mqexplorerplus2)**, for Windows, Linux and macOS.
+> **This project is archived. Its successor is [MQ Explorer Plus 2](https://bgiot.github.io/mqexplorerplus2/)**, for Windows, Linux and macOS.
 >
 > MQ Explorer Plus 2 is in beta: get it from its [releases page](https://github.com/bgiot/mqexplorerplus2/releases). It can import your settings and recent connections, and reads your dumps and parser definitions. Both versions can be installed side by side. Please report problems and ideas [there](https://github.com/bgiot/mqexplorerplus2/issues).
 >
